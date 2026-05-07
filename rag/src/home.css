@@ -1,0 +1,193 @@
+/* ===== RESET ===== */
+
+
+/* ===== PAGE ===== */
+.page {
+  display: flex;
+  height: 100vh;
+  background: #f8fafc;
+  color: #111;
+}
+
+/* ===== COLUMN 1 (PDF) ===== */
+.chooce-pdf {
+  width: 33.33%;
+  display: flex;
+  background-color: #ffffff;
+  height: 90vh;
+  flex-direction: column;
+  border-right: 1px solid #d6cfcf;
+}
+
+/* select */
+.select {
+  padding: 6px 10px;
+  font-size: 13px;
+  width: 90%;
+  margin: 10px auto;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* viewer */
+
+
+/* ===== COLUMN 2 (CHAT) ===== */
+.ai-box {
+  width: 33.33%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+}
+
+/* messages */
+.display {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+/* USER */
+.user-quastion {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.user-quastion div:last-child {
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 75%;
+}
+
+/* AI */
+.ai-answer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ai-answer div:last-child {
+  background: #e5e7eb;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 75%;
+}
+
+/* icons */
+.acount,
+.ai-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* INPUT AREA */
+.ai-box > div:last-child {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: white;
+}
+
+/* input */
+.quastion-input {
+  flex: 1;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* button */
+.input-btn {
+  margin-left: 8px;
+  width: 50px;
+  height: 45px;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-btn img {
+  width: 60%;
+}
+
+.input-btn:hover {
+  background: #16a34a;
+}
+
+/* ===== COLUMN 3 (UPLOAD) ===== */
+.input-box {
+  width: 33.33%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #ffffff;
+}
+
+/* upload */
+.pdf-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* hidden input */
+.input {
+  display: none;
+}
+
+.icon-btn {
+  background: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.icon {
+  width: 70px;
+}
+
+/* scan button */
+.scan {
+  background: #3b82f6;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.scan:hover {
+  background: #2563eb;
+}
+
+/* success icon */
+.ok-icon {
+  width: 25px;
+}
+
+/* scroll */
+.display::-webkit-scrollbar {
+  width: 6px;
+}
+
+.display::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+
+
+
