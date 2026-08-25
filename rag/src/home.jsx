@@ -22,7 +22,6 @@ const searchPluginInstance = searchPlugin();
 const { highlight, clearHighlights, jumpToMatch } = searchPluginInstance;
 
 
-// hi im just here to check stuff
 
   const refbtn = useRef(null);
   const scrollRef = useRef(null);
